@@ -1,0 +1,18 @@
+{
+  "name": "playwright-typescript-testautomation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript + Cucumber BDD for Next UK",
+  "scripts": {
+    "test": "HEADLESS=false PLAYWRIGHT_CHANNEL=chrome cucumber-js",
+    "test:headless": "cucumber-js",
+    "postinstall": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^11.0.1",
+    "@cucumber/pretty-formatter": "^1.0.1",
+    "@playwright/test": "^1.49.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
